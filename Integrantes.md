@@ -17,3 +17,14 @@ Biografía breve del Integrante 2.
 Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
 ## Juan Daniel Ardila Osses
+
+Biografía breve del Integrante 2.
+
+Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
+
+## Kevin Daniel Castro Mendoza
+
+Biografía breve del Integrante 2.
+
+Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
+
