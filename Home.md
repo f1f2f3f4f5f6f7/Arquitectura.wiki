@@ -3,3 +3,11 @@
 Este es el repositorio para el semestre del 2024-1 para la materia de estructuras 
 
 ## [Integrantes](https://github.com/f1f2f3f4f5f6f7/Arquitectura/wiki/Integrantes)
+
+### Area de proyectos
+| Práctica | Proyectos | Código | Explicación |
+|----------|---------- |--------| ----------- |
+| 1   | Proyecto 1   | vacio | vacio |
+| 2   | Proyecto 2    | vacio   | vacio |
+| 3   | Proyecto 3    | vacio    | vacio |
+
