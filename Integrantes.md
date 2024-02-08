@@ -24,7 +24,7 @@ Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
 ## Kevin Daniel Castro Mendoza
 
-Biografía breve del Integrante 2.
+Estudiante de sexto semestre de Ingeniería de sistemas e informática enfocado en adquirir conocimientos acerca de su carrera y establecer las bases para la implementación en un futuro.
 
 Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
