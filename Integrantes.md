@@ -24,7 +24,7 @@ Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
 ## Kevin Daniel Castro Mendoza
 
-Estudiante de sexto semestre de Ingeniería de sistemas e informática enfocado en adquirir conocimientos acerca de su carrera y establecer las bases para la implementación en un futuro.
+Estudiante de sexto semestre de **Ingeniería de Sistemas e Informática** con un gran interés en la **tecnología** y la **innovación**. Se destaca por su dedicación y perseverancia en la adquisición de conocimientos en áreas clave como **programación**, **desarrollo web** y **bases de datos**.
 
 Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
