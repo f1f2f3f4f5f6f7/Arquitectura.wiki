@@ -21,7 +21,7 @@ Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
 
 Soy Juan Daniel Ardila Osses, un estudiante de ingeniería de sistemas en la Universidad Industrial de Santander. Actualmente estoy cursando el sexto semestre de mi carrera, bachiller del Colegio Francisco del Virrey Solís. Desde que era joven, siempre he sentido una profunda pasión por la programación y el desarrollo tecnológico. Me considero un entusiasta incansable de estas disciplinas, siempre buscando nuevos desafíos y oportunidades para crecer. Como dijo una vez Steve Jobs: "La innovación distingue entre un líder y un seguidor", y mi objetivo es ser un líder en el mundo de la tecnología.
 
-Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
+Enlace del Integrante 2: [Instagram](https://www.instagram.com/daniel.ardila03/)
 
 ## Kevin Daniel Castro Mendoza
 
