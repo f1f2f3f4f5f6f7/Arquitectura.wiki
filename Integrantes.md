@@ -10,7 +10,7 @@ Enlace del Integrante 1: [Texto del enlace](enlace_del_integrante_1)
 
 ## Jhon Jairo Almanzar Quintero
 
-![Imagen del Integrante 2](blob:https://web.whatsapp.com/19b218f5-18b0-41e7-b6f7-cc5a0b9b1353)
+![Imagen del Integrante 2](https://web.whatsapp.com/19b218f5-18b0-41e7-b6f7-cc5a0b9b1353)
 
 Hola soy Jhon Jairo Almanzar un estudiante de sexto semestre de Ingeniería en Sistemas en la Universidad Industrial de Santander con un gusto por la innovación y el potencial transformador de la tecnología. Me gradué del Colegio Comuneros, donde adquirí buena formación académica y valores que guían mi camino. Poseo una habilidad para aprender rápidamente, lo que me ha permitido ser recursivo en los problemas que se me han presentado hasta el momento. Mis intereses abarcan la tecnología, el deporte y los videojuegos, los cuales no solo enriquecen mi vida personal, sino que también alimentan mi creatividad y mi enfoque hacia soluciones innovadoras en el campo de la tecnología.
 
