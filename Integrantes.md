@@ -26,7 +26,7 @@ Enlace del Integrante 2: [Instagram](https://www.instagram.com/daniel.ardila03/)
 
 ![Imagen del Integrante 1](https://i.imgur.com/T3w6Xk9.jpeg)
 
-Estudiante de sexto semestre de **Ingeniería de Sistemas e Informática** con un gran interés en la **tecnología** y la **innovación**. Se destaca por su dedicación y perseverancia en la adquisición de conocimientos en áreas clave como **programación**, **desarrollo web** y **bases de datos**.
+Estudiante de sexto semestre de **Ingeniería de Sistemas e Informática** con un gran interés en la **tecnología** y la **innovación**. Me destaco por la dedicación y perseverancia en la adquisición de conocimientos en áreas clave como **programación**, **desarrollo web** y **bases de datos**.
 
 Enlace del Integrante 2: [Instagram](https://www.instagram.com/kys.wc/)
 
