@@ -1,10 +1,9 @@
 # Integrantes
 
 ## Juan Pablo Avila Quitian
+<img src="https://scontent.fbga1-4.fna.fbcdn.net/v/t39.30808-6/292471720_3583890315171762_362586150475061200_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=dd5e9f&_nc_ohc=sPU-j6kzgGMAX-pJMcF&_nc_ht=scontent.fbga1-4.fna&oh=00_AfDRd-bASN2N5rFArE_2L_GZyI2nkp0yePlqoA9y5Gc95g&oe=65D12743" alt="Imagen del Integrante 1" width="500"/>
 
-![Imagen del Integrante 1](https://img.freepik.com/foto-gratis/chico-guapo-seguro-posando-contra-pared-blanca_176420-32936.jpg?size=626&ext=jpg&ga=GA1.1.1803636316.1707350400&semt=sph)
-
-Biografía breve del Integrante 1.
+Soy un estudiante de la carrera de Ingenieria de sistemas, soy apasionado en las cosas que hago y siempre con mucho compromiso, soy de un pueblo del Cesar llamado San Martin
 
 Enlace del Integrante 1: [Texto del enlace](enlace_del_integrante_1)
 
