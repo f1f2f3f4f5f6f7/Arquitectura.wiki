@@ -7,7 +7,7 @@ Este es el repositorio para el semestre del 2024-1 para la materia de estructura
 | Area de proyectos 
 | Práctica | Proyectos | Código | Explicación |
 |----------|---------- |--------| ----------- |
-| 1   | Proyecto 1   | vacio | vacio |
+| 1   | Proyecto 1   | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/tree/main/Practicas/01) | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/01/Explicacion.md)|
 | 2   | Proyecto 2    | vacio   | vacio |
 | 3   | Proyecto 3    | vacio    | vacio |
 
