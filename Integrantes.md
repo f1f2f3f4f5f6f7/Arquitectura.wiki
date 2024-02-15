@@ -16,6 +16,8 @@ Correo electronico: avilaquitianjuanpablo@gmail.com
 
 Hola soy Jhon Jairo Almanzar un estudiante de sexto semestre de Ingeniería en Sistemas en la Universidad Industrial de Santander con un gusto por la innovación y el potencial transformador de la tecnología. Me gradué del Colegio Comuneros, donde adquirí buena formación académica y valores que guían mi camino. Poseo una habilidad para aprender rápidamente, lo que me ha permitido ser recursivo en los problemas que se me han presentado hasta el momento. Mis intereses abarcan la tecnología, el deporte y los videojuegos, los cuales no solo enriquecen mi vida personal, sino que también alimentan mi creatividad y mi enfoque hacia soluciones innovadoras en el campo de la tecnología.
 
+- Una máquina puede hacer el trabajo de cincuenta hombres ordinarios. Ninguna máquina puede hacer el trabajo de un hombre extraordinario. - Elbert Hubbard
+
 Enlace del Integrante 2: [Instagram: ](https://www.instagram.com/jhon.j.a/)
 
 ## Juan Daniel Ardila Osses
