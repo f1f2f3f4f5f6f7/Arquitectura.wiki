@@ -16,14 +16,14 @@ Correo electronico: avilaquitianjuanpablo@gmail.com
 
 Hola soy Jhon Jairo Almanzar un estudiante de sexto semestre de Ingeniería en Sistemas en la Universidad Industrial de Santander con un gusto por la innovación y el potencial transformador de la tecnología. Me gradué del Colegio Comuneros, donde adquirí buena formación académica y valores que guían mi camino. Poseo una habilidad para aprender rápidamente, lo que me ha permitido ser recursivo en los problemas que se me han presentado hasta el momento. Mis intereses abarcan la tecnología, el deporte y los videojuegos, los cuales no solo enriquecen mi vida personal, sino que también alimentan mi creatividad y mi enfoque hacia soluciones innovadoras en el campo de la tecnología.
 
-Enlace del Integrante 2: [Texto del enlace](enlace_del_integrante_2)
+Enlace del Integrante 2: [Instagram: ](https://www.instagram.com/jhon.j.a/)
 
 ## Juan Daniel Ardila Osses
 ![Imagen del Integrante 1](https://instagram.fbga1-4.fna.fbcdn.net/v/t51.2885-19/425729281_301597896258142_6138422152790486925_n.jpg?stp=dst-jpg_s320x320&_nc_ht=instagram.fbga1-4.fna.fbcdn.net&_nc_cat=110&_nc_ohc=SZeSQXIAqdMAX9kq8KB&edm=AOQ1c0wBAAAA&ccb=7-5&oh=00_AfCNgN3ZSQugtSecF6-6Tum7FX7qSxhVOBucurQjWJ6p4Q&oe=65CC1F71&_nc_sid=8b3546)
 
 Soy Juan Daniel Ardila Osses, un estudiante de ingeniería de sistemas en la Universidad Industrial de Santander. Actualmente estoy cursando el sexto semestre de mi carrera, bachiller del Colegio Francisco del Virrey Solís. Desde que era joven, siempre he sentido una profunda pasión por la programación y el desarrollo tecnológico. Me considero un entusiasta incansable de estas disciplinas, siempre buscando nuevos desafíos y oportunidades para crecer. Como dijo una vez Steve Jobs: "La innovación distingue entre un líder y un seguidor", y mi objetivo es ser un líder en el mundo de la tecnología.
 
-Enlace del Integrante 2: [Instagram](https://www.instagram.com/daniel.ardila03/)
+Enlace del Integrante 3: [Instagram](https://www.instagram.com/daniel.ardila03/)
 
 ## Kevin Daniel Castro Mendoza
 
@@ -33,5 +33,5 @@ Estudiante de sexto semestre de **Ingeniería de Sistemas e Informática** con u
 
 "La única forma de hacer un gran trabajo es amar lo que haces." - Steve Jobs
 
-Enlace del Integrante 2: [Instagram](https://www.instagram.com/kys.wc/)
+Enlace del Integrante 4: [Instagram](https://www.instagram.com/kys.wc/)
 
