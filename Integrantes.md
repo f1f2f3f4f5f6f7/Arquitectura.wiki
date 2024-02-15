@@ -28,5 +28,7 @@ Enlace del Integrante 2: [Instagram](https://www.instagram.com/daniel.ardila03/)
 
 Estudiante de sexto semestre de **Ingeniería de Sistemas e Informática** con un gran interés en la **tecnología** y la **innovación**. Me destaco por la dedicación y perseverancia en la adquisición de conocimientos en áreas clave como **programación**, **desarrollo web** y **bases de datos**.
 
+"La única forma de hacer un gran trabajo es amar lo que haces." - Steve Jobs
+
 Enlace del Integrante 2: [Instagram](https://www.instagram.com/kys.wc/)
 
