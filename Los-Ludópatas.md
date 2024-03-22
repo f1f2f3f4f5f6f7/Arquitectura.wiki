@@ -9,5 +9,6 @@ Este es el repositorio para el semestre del 2024-1 para la materia de estructura
 |----------|---------- |--------| ----------- |
 | 1   | Proyecto 1   | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/tree/main/Practicas/01) | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/01/Explicacion.md)|
 | 2   | Proyecto 2    | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/tree/main/Practicas/02)  | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/02/Explicacion.md) |
-| 3   | Proyecto 3    | vacio    | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/03/Explicacion.md) |
+| 3   | Proyecto 3    | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/tree/main/Practicas/03)   | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/03/Explicacion.md) |
+| 4   | Proyecto 3    | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/tree/main/Practicas/04)   | [Link](https://github.com/f1f2f3f4f5f6f7/Arquitectura/blob/main/Practicas/04/Explicacion.md) |
 
